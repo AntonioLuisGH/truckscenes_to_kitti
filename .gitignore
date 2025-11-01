@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+venv/
+.env/
+.env*/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# VSCode / PyCharm
+.vscode/
+.idea/
+
+# Data or large files (optional, adjust as needed)
+data/
+output/
